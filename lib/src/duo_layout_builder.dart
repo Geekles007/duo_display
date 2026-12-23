@@ -239,7 +239,7 @@ bool _separates(DisplayFeature feature, {required bool splitWhenFlat}) {
   return switch (feature.state) {
     DisplayFeatureState.postureHalfOpened => true,
     DisplayFeatureState.postureFlat => splitWhenFlat,
-    DisplayFeatureState.unknown => false,
+    _ => false,
   };
 }
 
